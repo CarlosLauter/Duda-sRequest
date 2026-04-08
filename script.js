@@ -1,3 +1,7 @@
+const preloadImage = new Image()
+preloadImage.src = 'images/Duda.png'
+
+
 function negation() {
     alert('Então vai tomar no cu')
 }
